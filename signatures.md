@@ -10,5 +10,5 @@ anti-tampering
 
 nail polish
 
-thief knot (thiev's, thieves, bag knot)
+thief knot (thief's, thieves, bag knot)
 
