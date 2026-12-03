@@ -16,7 +16,7 @@ This project is licensed under the Creative Commons Attribution-NonCommercial-Sh
 - QRZ, 73 [to do link]()
   - Prosigns
   - Q codes from ARRL and ITU
-  - 5NN
+  - 5nn
 - Hospitals (Code Blue, Pink, Purple)
   - **Code Red** – Fire
   - **Code Blue** – Adult medical emergency
